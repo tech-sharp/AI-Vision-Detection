@@ -34,4 +34,4 @@ pip install ultralytics opencv-python matplotlib numpy
 from google.colab import files
 uploaded = files.upload()
 
-results = model(image_path)
+results = model(image_path)
